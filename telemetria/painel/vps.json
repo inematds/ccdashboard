@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-10-16",
+  "atualizado": "2026-12-08",
   "nota": "Inventário escrito à mão (detalhe em ~/projetos/wifi/VPS.md). Disco, RAM e uptime são lidos ao vivo por SSH a cada 10 min.",
   "vps": [
     {
@@ -46,6 +46,14 @@
       "roda": ["n8n 2.4.8 em Docker (32 workflows, 10 ativos: série nm85 de cobrança/labels INEMA.VIP)", "nginx + certbot (80/443)"],
       "obs": "Backup do n8n em 16/10/2026: ~/projetos/output/backup-n8n-hostinger-2026-10-16/. ufw desligado.",
       "chave": "id_ed25519 e id_ed25519_inema (instaladas 16/10/2026)"
+    },
+    {
+      "id": "vps7", "nome": "ubuntu-2gb-dez2026-vps7", "hostname": "ubuntu-2gb-dez2026-vps7", "ip": "5.222.64.83",
+      "provedor": "Hetzner", "plano": "1 vCPU · 2 GB · 40 GB", "local": "—",
+      "dominios": [],
+      "roda": ["caixa inema-motores em Docker (repo inemaccbot-vps-docker 1.2.3, porta 8202, CAIXA_MOTOR=codex)", "bot sem token (desligado); horários e x3 desligados"],
+      "obs": "Criada 05/12/2026. 07/12: caixa nova inema-motores; caixa antiga desligada. Swap 2 G.",
+      "chave": "id_ed25519_inema"
     }
   ]
 }
